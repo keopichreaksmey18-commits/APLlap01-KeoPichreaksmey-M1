@@ -1,0 +1,8 @@
+print("Name:", "Dara")
+print("Age:", 20)
+print("Coffee price:", 2.50)
+print("student:", True)
+print( type("Dara"))
+print(type(20))
+print(type(2.50))   
+print(type(True))

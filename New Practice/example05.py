@@ -1,0 +1,1 @@
+print(f"Duration:{int(input("Enter video duration in seconds:")) // 60} minutes and {int(input("Enter video duration in seconds:")) % 60} seconds")

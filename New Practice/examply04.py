@@ -1,0 +1,1 @@
+print(f"Total amount: ${(float(input("Enter the amount in USD: "))) * 4100}KHR")
